@@ -1,0 +1,9 @@
+<resources>
+    <color name="ic_bg">#c08a55</color>
+    <color name="paint">#C3D8D4</color>
+    <style name="Theme.Tiltwood" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paint</item>
+        <item name="android:colorPrimary">@color/ic_bg</item>
+        <item name="android:colorAccent">#B8322A</item>
+    </style>
+</resources>

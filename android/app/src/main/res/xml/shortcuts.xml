@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="daily" android:enabled="true" android:icon="@drawable/sc_daily"
+        android:shortcutShortLabel="@string/daily" android:shortcutLongLabel="@string/daily_long">
+        <intent android:action="android.intent.action.VIEW" android:data="tiltwood://daily"
+            android:targetPackage="io.github.mtyoung99.tiltwood"
+            android:targetClass="io.github.mtyoung99.tiltwood.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="endless" android:enabled="true" android:icon="@drawable/sc_endless"
+        android:shortcutShortLabel="@string/endless" android:shortcutLongLabel="@string/endless">
+        <intent android:action="android.intent.action.VIEW" android:data="tiltwood://endless"
+            android:targetPackage="io.github.mtyoung99.tiltwood"
+            android:targetClass="io.github.mtyoung99.tiltwood.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="boards" android:enabled="true" android:icon="@drawable/sc_boards"
+        android:shortcutShortLabel="@string/boards" android:shortcutLongLabel="@string/boards">
+        <intent android:action="android.intent.action.VIEW" android:data="tiltwood://boards"
+            android:targetPackage="io.github.mtyoung99.tiltwood"
+            android:targetClass="io.github.mtyoung99.tiltwood.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="calm" android:enabled="true" android:icon="@drawable/sc_calm"
+        android:shortcutShortLabel="@string/calm" android:shortcutLongLabel="@string/calm">
+        <intent android:action="android.intent.action.VIEW" android:data="tiltwood://calm"
+            android:targetPackage="io.github.mtyoung99.tiltwood"
+            android:targetClass="io.github.mtyoung99.tiltwood.MainActivity" />
+    </shortcut>
+</shortcuts>

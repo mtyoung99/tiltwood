@@ -1,0 +1,17 @@
+{
+  "name": "Tiltwood",
+  "short_name": "Tiltwood",
+  "description": "A wooden labyrinth for the phone: tilt to roll a steel ball past the holes. 40 boards, a Daily Board, Three Balls, Bead Hunt and Calm.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#c3d8d4",
+  "theme_color": "#c3d8d4",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Tiltwood</string>
+    <string name="daily">Daily</string>
+    <string name="daily_long">Daily Board</string>
+    <string name="endless">Three Balls</string>
+    <string name="boards">Boards</string>
+    <string name="calm">Calm</string>
+</resources>
